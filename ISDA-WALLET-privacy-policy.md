@@ -1,5 +1,5 @@
 
-ISDA WALLET privacy policy 
+ISDA-WALLET privacy policy 
 
  ISDA (hereinafter referred to as the "Company") takes the protection of users' personal information very seriously and is doing its best to protect the personal information provided by users to the company in order to use the company's services (mobile app services). Accordingly, the company complies with laws related to personal information protection such as the “Act on Promotion of Information and Communications Network Utilization and Information Protection, etc.” and the “Personal Information Protection Act”. 
 
