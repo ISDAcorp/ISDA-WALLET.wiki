@@ -245,8 +245,8 @@ Phone: 010-3051-6223
 
 [Developer information]
 
-Name: Kim Min-Jeong 
+Name: Moon Jea-kyu
 
 E-mail: isda.development@gmail.com 
 
-Phone: 010-8623-2190 
+Phone: 010-3051-6223 
